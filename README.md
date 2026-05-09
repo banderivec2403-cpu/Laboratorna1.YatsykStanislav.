@@ -1,0 +1,1 @@
+# Laboratorna1.YatsykStanislav.
